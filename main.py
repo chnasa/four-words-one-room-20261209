@@ -12,7 +12,7 @@ import os
 
 ENTRY = (
     'The whole office went quiet. "Sorry, I meant the ninth printer, '
-    "not your third divorce — the printer apologised first, on page "
+    "not your third divorce, the printer apologised first, on page "
     'forty-seven."'
 )
 

@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50/chnasa/four-words-one-room-20261209/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50)
 [![reward](https://make.fun/badge/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50/chnasa/four-words-one-room-20261209/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50)
 
-One line said out loud in a quiet office — a cancelled apology, a ninth printer, a third divorce. One context sentence plus one quoted line of speech, 140 characters, written by a deterministic program for make.fun's "Four Words, One Room: The Line You Said Out Loud" bounty.
+One line said out loud in a quiet office — a cancelled apology, a ninth printer, a third divorce. One context sentence plus one quoted line of speech, 139 characters, written by a deterministic program for make.fun's "Four Words, One Room: The Line You Said Out Loud" bounty.
 
 ## Run it
 
