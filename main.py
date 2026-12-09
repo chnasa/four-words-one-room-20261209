@@ -11,8 +11,8 @@ directory is created if missing; existing files in it are left alone.
 import os
 
 ENTRY = (
-    'The whole office went quiet. "Sorry, I meant the ninth printer, '
-    "not your third divorce, the printer apologised first, on page "
+    'The whole office went quiet. "I take it back, I meant the ninth printer, '
+    "not your third divorce, it said sorry first, on page "
     'forty-seven."'
 )
 
